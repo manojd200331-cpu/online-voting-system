@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+
+    <style>
+
+        body {
+
+            margin: 0;
+            padding: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            height: 100vh;
+
+            font-family: 'Segoe UI', sans-serif;
+
+            background: linear-gradient(
+                135deg,
+                #000000,
+                #1a1a1a,
+                #3b2f00,
+                #d4af37
+            );
+
+            background-size: 300% 300%;
+
+            animation: bgMove 10s ease infinite;
+
+            overflow: hidden;
+
+            color: white;
+        }
+
+        /* Background Animation */
+        @keyframes bgMove {
+
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Voting Icon */
+        .icon {
+
+            font-size: 100px;
+
+            animation: float 2s infinite alternate;
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+
+            from {
+                transform: translateY(0px);
+            }
+
+            to {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* Main Title */
+        h1 {
+
+            margin: 10px 0;
+
+            font-size: 80px;
+
+            color: gold;
+
+            text-shadow:
+                0 0 10px gold,
+                0 0 20px #ffcc00,
+                0 0 40px #b8860b;
+
+            animation: glow 2s infinite alternate;
+        }
+
+        /* Glow Animation */
+        @keyframes glow {
+
+            from {
+
+                text-shadow:
+                    0 0 10px gold;
+            }
+
+            to {
+
+                text-shadow:
+                    0 0 20px gold,
+                    0 0 40px #ffcc00,
+                    0 0 60px #b8860b;
+            }
+        }
+
+        /* Subtitle */
+        h2 {
+
+            margin-top: 10px;
+
+            font-size: 35px;
+
+            color: white;
+
+            animation: fade 2s infinite;
+        }
+
+        /* Fade Animation */
+        @keyframes fade {
+
+            0% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.5;
+            }
+        }
+
+        /* Small Text */
+        p {
+
+            margin-top: 10px;
+
+            font-size: 20px;
+
+            color: #f1f1f1;
+        }
+
+        /* Loader */
+        .loader {
+
+            margin-top: 35px;
+
+            width: 50px;
+            height: 50px;
+
+            border: 5px solid rgba(255,255,255,0.2);
+
+            border-top: 5px solid gold;
+
+            border-radius: 50%;
+
+            animation: spin 1s linear infinite;
+        }
+
+        /* Spin Animation */
+        @keyframes spin {
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+
+    <!-- Auto Redirect -->
+    <script>
+
+        setTimeout(function () {
+
+            window.location.href = "/login";
+
+        }, 4000);
+
+    </script>
+
+</head>
+
+<body>
+
+    <div class="icon">🗳️</div>
+
+    <h1>TEAM UNKNOWN</h1>
+
+    <h2>Online Voting System</h2>
+
+    <p>Secure • Smart • Fast Voting Platform</p>
+
+    <div class="loader"></div>
+
+</body>
+
+</html>

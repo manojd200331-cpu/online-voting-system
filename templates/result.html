@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Online Voting System</h1>
+
+<h2>Election Results</h2>
+
+<table border="1" align="center">
+
+    <tr>
+        <th>Candidate</th>
+        <th>Votes</th>
+    </tr>
+
+    {% for row in results %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<h3>
+Winner:
+{{ results[0][0] }}
+</h3>
+
+<br><br>
+
+<a href="/logout">
+    <button>Logout</button>
+</a>
+
+</body>
+</html>

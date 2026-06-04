@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+   <h1>Online Voting System</h1>
+<h2>Vote for Candidate</h2>
+
+<form method="POST">
+  <select name="candidate">
+    {% for c in candidates %}
+      <option value="{{ c[0] }}">{{ c[1] }}</option>
+    {% endfor %}
+  </select><br>
+
+  <button type="submit">Submit Vote</button>
+</form>
+
+</body>
+</html>

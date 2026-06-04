@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #000000,
+        #1a1a1a,
+        #3b2f00,
+        #d4af37
+    );
+
+    background-size: 300% 300%;
+
+    animation: bgMove 10s ease infinite;
+
+    text-align: center;
+
+    color: white;
+}
+
+/* Smooth Background Animation */
+@keyframes bgMove {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Main Heading */
+h1 {
+
+    margin-top: 30px;
+
+    font-size: 60px;
+
+    color: #ffd700;
+
+    text-shadow:
+        0 0 10px #ffd700,
+        0 0 20px #b8860b;
+
+    animation: glow 2s infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes glow {
+
+    from {
+        text-shadow:
+            0 0 10px #ffd700;
+    }
+
+    to {
+        text-shadow:
+            0 0 20px #ffd700,
+            0 0 40px #ffcc00;
+    }
+}
+
+/* Sub Heading */
+h2 {
+
+    margin-top: 20px;
+
+    font-size: 35px;
+
+    color: white;
+}
+
+/* Forms */
+form {
+
+    background: rgba(255,255,255,0.08);
+
+    padding: 30px;
+
+    width: 320px;
+
+    margin: 40px auto;
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 0 20px rgba(255,215,0,0.2);
+
+    animation: fadeUp 1s;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Inputs */
+input,
+select {
+
+    width: 90%;
+
+    padding: 12px;
+
+    margin: 12px 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #ffd700
+    );
+
+    color: black;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+button:hover {
+
+    transform: scale(1.06);
+
+    box-shadow: 0 0 20px gold;
+}
+
+/* Result Table */
+table {
+
+    margin: auto;
+
+    width: 70%;
+
+    border-collapse: collapse;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    animation: fadeUp 1s;
+}
+
+/* Table Heading */
+th {
+
+    background: rgba(255,215,0,0.2);
+
+    color: gold;
+
+    padding: 16px;
+
+    font-size: 22px;
+}
+
+/* Table Data */
+td {
+
+    background: rgba(255,255,255,0.9);
+
+    color: black;
+
+    padding: 16px;
+
+    font-size: 18px;
+}
+
+/* Winner */
+h3 {
+
+    margin-top: 35px;
+
+    color: gold;
+
+    font-size: 38px;
+
+    animation: pulse 1s infinite alternate;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.05);
+    }
+}
+
+/* Links */
+a {
+
+    text-decoration: none;
+
+    color: gold;
+
+    font-weight: bold;
+}
